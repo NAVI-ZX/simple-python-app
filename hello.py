@@ -1,4 +1,5 @@
-def greet():
-	print("Hello,Welcome To GithHub Python app!")
-if__name__="__main__":
-	greet()
+def main():
+    print("Hello World")
+
+if __name__ == "__main__":
+    main()
